@@ -22,7 +22,7 @@ jobs. Individual employee workload and availabilities should be able to be visua
 
 2. How we intend to address the problems in our project
 * use SQL to create a database for the employees and the manager
-* create different platform for employee and manager
+* create different interfaces for staff and managers
 
 ***
 
